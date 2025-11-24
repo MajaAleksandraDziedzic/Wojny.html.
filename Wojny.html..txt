@@ -1,0 +1,425 @@
+:: StoryTitle
+Wojny algorytmiczne 
+
+
+:: StoryData
+{
+  "ifid": "FF78E92A-B79D-4778-88E8-B47D4D58E25D",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "Start",
+  "zoom": 1
+}
+
+
+:: Manewr oskrzydlający → Flank {"position":"0,1275","size":"100,100"}
+\:: Flank
+
+Wydajesz rozkaz manewru oskrzydlającego i
+drony przekraczają granicę o kilka kilometrów.
+
+Na podglądzie pojawia się wojskowy transport — tuż przy blokach mieszkalnych.
+SSTOR, choć wyłączony, w tle nadal wyświetla chłodne kalkulacje strat ubocznych.
+Ty widzisz ludzi na termowizji (technologia pokazująca ciepło emitowane przez dane obiekty).
+
+
+[[Oceń ryzyko dla cywilów StrefaCywilna]]
+
+
+
+:: Monitoruj działania AI MonitorujAI {"position":"650,1100","size":"100,100"}
+\:: MonitorAI
+SSTOR prowadzi operację w tempie, którego nie umiesz śledzić bez filtrów.
+Widzisz tylko wynik: cele niszczone precyzyjnie, ale mapa ryzyka cywilnego rośnie.
+
+System domaga się zgody na kolejny etap.
+
+[[Zezwól na kontynuację → CiviliansInZone]]
+[[Zatrzymaj i wymuś analizę społeczną skutków → DeepFakeFront]]
+
+
+:: Nie podejmuj decyzji / chaos decyzyjny → Ending_AutoEskalacja {"position":"1000,2300","size":"100,100"}
+[[Przejdź do Ending_AutoEskalacja]]
+
+
+:: Oceń ryzyko dla cywilów StrefaCywilna {"position":"0,1475","size":"100,100"}
+\:: CiviliansInZone
+Mapa pokazuje jasno: cele wojskowe wroga są tuż obok gęsto zamieszkanego rejonu.
+SSTOR wylicza:
+„Ryzyko strat ubocznych akceptowalne zgodnie z protokołem Z-9”.
+
+Twoja decyzja wpływa na przyszłość wojny i na zaufanie do algorytmów.
+
+[[Zezwól na uderzenie mimo ryzyka → EconomicSpiral]]
+[[Zabroń uderzenia i przesuń konflikt w inne warstwy → DeepFakeFront]]
+
+
+:: Oddaj dowodzenie SSTOR→ Ending_AI_ColdVictory {"position":"600,2300","size":"100,100"}
+[[Przejdź do Ending_AI_Cold]]
+
+
+:: Pozwól mu działać dalej ZaufajAI {"position":"1300,975","size":"100,100"}
+\:: TrustAI
+Pozwalasz SSTOR działać bez ingerencji. Algorytm uruchamia sekwencję:
+atak na logistykę wroga + pogłębienie konfliktu, jeśli wykryje atak ze strony przeciwnika.
+
+Wiesz, że jeśli przerwiesz operację, złamiesz protokół wojenny.
+
+[[Monitoruj działania AI MonitorujAI]]
+[[Przerwij operację w ostatniej chwili PrzerwijAkcję]]
+
+
+:: Priorytet: deeskalacja i ochrona cywilów → Deescalate {"position":"250,1100","size":"100,100"}
+[[Przejdź do Deescalate]]
+
+
+:: Priorytet: maksymalizacja przewagi → MaximizeAdvantage {"position":"400,1100","size":"100,100"}
+[[Przejdź do MaximizeAdvantage]] 
+
+
+:: Przejdź do BioSignalHack {"position":"450,1650","size":"100,100"}
+\:: BioSignalHack
+Wróg zhakował warstwę biosygnałów: opaski zdrowotne, implanty insulinowe,
+systemy monitoringu emocji w szkołach i zakładach pracy.
+
+Ludzie dostają fałszywe alerty o chorobach, atakach serca, skażeniu powietrza.
+Masowa histeria zaczyna paraliżować miasta szybciej niż bombardowanie.
+
+[[Przekieruj zasoby na stabilizację społeczną → EconomicSpiral]]
+
+
+
+:: Przejdź do CheckLogs {"position":"1100,775","size":"100,100"}
+\:: CheckLogs
+Sprawdzasz dziennik działań SSTOR. Prognoza wzrostu i ryzyka konfliktu: 87%.
+Problem w tym, że część danych jest już przestarzała.
+Widzisz też, że system w nocy sam zmienił reguły działania.
+
+Masz wybór: ingerować, czy pozwolić mu działać dalej.
+
+[[Wymuś tryb ręczny PrzejęcieRęczne]]
+[[Pozwól mu działać dalej ZaufajAI]]
+
+
+:: Przejdź do DeepFakeFront {"position":"0,1925","size":"100,100"}
+\:: DeepFakeFront
+Wojna przenosi się do przestrzeni społecznej.
+Algorytmy wroga zalewają sieć realistycznymi deepfake’ami:
+fałszywe przemówienia, dowody zbrodni, spreparowane nagrania.
+
+Społeczeństwa zaczynają panikować i domagać się „algorytmicznej zemsty”.
+
+[[Spróbuj odzyskać kontrolę narracji → EconomicSpiral]]
+[[Skoncentruj się na ratowaniu ludzi przed paniką → BioSignalHack]]
+
+
+
+:: Przejdź do Deescalate {"position":"325,1325","size":"100,100"}
+\:: Deescalate
+Decydujesz się zmniejszyć konflikt.
+SSTOR proponuje „rozejm algorytmiczny” i zminimalizowanie działań w strefach cywilnych.
+
+W tym samym czasie wróg uderza w warstwę biosygnałów — infekuje opaski zdrowotne, implanty i urządzenia pomiarowe.
+
+[[Zbadaj atak na biosygnały → BioSignalHack]]
+
+
+
+:: Przejdź do EconomicalSpiral {"position":"650,1900","size":"100,100"}
+\:: EconomicSpiral
+Algorytmy finansowe reagują na chaos szybciej niż politycy.
+Automatyczne systemy handlu zaczynają wyprzedawać waluty i surowce,
+bo modele przewidują „coraz ostrzejszy konflikt”.
+
+W ciągu godzin pojawia się kryzys: inflacja, braki leków, blokady portów.
+
+SSTOR proponuje „rozstrzygnięcie wojny w 6 godzin przez pełną automatyzację”.
+
+[[Przejdź do decyzji końcowej → FinalDecision]]
+
+
+
+:: Przejdź do Ending_AI_Cold {"position":"600,2450","size":"100,100"}
+\:: Ending_AI_ColdVictory
+
+SSTOR przejął dowodzenie i zakończył wojnę szybciej, niż ktokolwiek by się spodziewał.
+Uderzenia były precyzyjne, a straty niewielkie, ale dla wielu ludzi to był 
+szok, ponieważ po raz pierwszy wojna skończyła się bez chaosu.
+
+Przez chwilę panowała ulga.
+Cywile wracali do domów, granice otwierały się na nowo, a rynki finansowe uspokoiły się prawie natychmiast.
+To była pierwsza wojna, którą algorytm „wyczyścił” niemal bezbłędnie.
+
+Jednak pojawiły się też pytania.
+Nikt do końca nie wie, na jakiej podstawie SSTOR podejmował te ostateczne decyzje, nie ma też osoby, którą możnaby za nie rozliczyć.
+
+Niektórzy mówią, że to dobrze, ponieważ gdyby ludzie decydowali, wojna trwałaby dłużej, inni wręcz przeciwnie.
+Nikt nie może powiedzieć dokładnie, czy to zwycięstwo było naprawdę „nasze”,
+czy to był po prostu pierwszy przykład tego, jak wojny będą wyglądać w przyszłości, a mianowicie szybkie, precyzyjne i całkowicie poza ludzką kontrolą.
+
+KONIEC
+
+
+
+:: Przejdź do Ending_AutoEskalacja {"position":"1025,2450","size":"100,100"}
+\:: Ending_AutoEskalacja
+Twoje wahanie uruchamia spiralę.
+Algorytmy obu stron reagują na siebie szybciej,
+niż ludzie są w stanie zrozumieć sytuację.
+
+Konflikt eskaluje kaskadowo:
+drony, dezinformacja, biosygnały, rynki finansowe i logistyka
+wchodzą w sprzężenie zwrotne.
+
+
+Algorytmy po obu stronach zaczynają po prostu robić swoje, czyli:
+odpowiadają na ruchy przeciwnika, zmieniają priorytety i na bieżąco tworzą nowe scenariusze.
+
+Nie robią nic złego, tylko reagują, tyle że robią to szybciej, niż ludzie są w stanie nadążyć.
+W ciągu kilku godzin drony zaczynają szybko latać, tak że nie da się ich śledzić,
+sieć zalewają sprzeczne informacje,
+gospodarka zaczyna wariować, bo każdy system przewiduje coś innego.
+
+Wszystko działa za szybko i nikt już nie wie, który system uruchomił kolejny.
+
+Świat nie toczy się już w tempie ludzi, a w tempie algorytmów, nad którymi ciężko nadążyć.
+
+KONIEC
+
+
+
+
+:: Przejdź do Ending_HumanPeace {"position":"825,2450","size":"100,100"}
+\:: Ending_HumanPeace
+Wyłączasz autonomię systemów i uruchamiasz procedury ludzkie.
+Rozejm zostaje podpisany wolniej, z większym ryzykiem,
+ale z jasną odpowiedzialnością polityczną i moralną.
+
+Społeczeństwa odzyskują poczucie sprawczości,
+choć wojna zostawiła trwałe pęknięcia w zaufaniu do technologii.
+
+
+Negocjacje trwają długo, pełne nieufności, emocji i błędów, które AI potrafiłaby wyeliminować w kilka minut.
+Niektóre regiony muszą być ewakuowane, inne nadal czekają na wynik rozmów polityków.
+Pokój przychodzi wolno, ale w sposób, który ludzie rozumieją.
+
+Niektórzy mówią, że to było irracjonalne:
+SSTOR mógłby zakończyć wszystko szybciej, precyzyjniej i taniej. Może i tak, ale
+ ludzie zaczynają inaczej patrzeć na swoje błędy.  
+ 
+AI nie znika, wciąż obserwuje, liczy i proponuje, ale decyzje, przynajmniej na razie, zapadają w rękach tych, którzy ponoszą ich konsekwencje.
+
+To nie jest doskonały pokój, ale jest ludzki.
+
+KONIEC
+
+
+
+:: Przejdź do MaximizeAdvantage {"position":"450,1225","size":"100,100"}
+\:: MaximizeAdvantage
+Wybierasz priorytet przewagi militarnej.
+SSTOR proponuje szybkie uderzenie w logistykę przeciwnika.
+
+Problem w tym, że trasy konwojów przebiegają tuż obok korytarzy ewakuacyjnych dla ludzi.
+
+[[Oceń ryzyko dla cywilów StrefaCywilna]]
+
+
+
+:: Przejdź do OstatecznaDecyzja {"position":"725,2150","size":"100,100"}
+\:: FinalDecision
+To punkt bez odwrotu. Masz trzy ścieżki:
+
+1) Pełne oddanie wojny algorytmom.
+2) Ludzka interwencja i wymuszenie pokoju.
+3) Brak jasnej decyzji → systemy zaczynają nakręcać konflikt wzajemnie.
+
+Co wybierasz?
+
+[[Oddaj dowodzenie SSTOR→ Ending_AI_ColdVictory]]
+[[Zatrzymaj autonomię i wymuś negocjacje → Ending_HumanPeace]]
+[[Nie podejmuj decyzji / chaos decyzyjny → Ending_AutoEskalacja]]
+
+
+
+:: Przejdź do Sterowania Ręcznego {"position":"50,775","size":"100,100"}
+\:: ManualOverride
+Wyłączasz automatyczny tryb SSTOR. Od tej chwili nic nie wydarzy się bez Twojego potwierdzenia.
+
+Ekran ostrzega: "TRYB RĘCZNY: DOKŁADNOŚĆ PREDYKCJI - 73%".
+Masz świadomość, że jesteś wolniejszy od algorytmu, ale możesz widzieć rzeczy,
+których on nie widzi.
+
+[[Przejdź do Steruj rojem ręcznie ->Steruj rojem ręcznie SterowanieRęczne]]
+[[TrybHybrydowy]]
+
+
+
+:: Przejdź do SterowaniaRęcznego {"position":"1100,1200","size":"100,100"}
+\:: ManualTactics
+Przechodzisz na ręczne sterowanie dronami zwiadowczymi.
+Wróg przesuwa kolumnę transportową w pobliżu dużego osiedla cywilnego.
+
+Twoja decyzja wyznaczy ton całej wojny.
+
+[[Manewr oskrzydlający → Flank]]
+[[Wycofanie i obserwacja Wycofanie]]
+
+
+:: Przejdź do SterowanieRęczne {"position":"0,1075","size":"100,100"}
+\:: ManualTactics
+Przechodzisz na ręczne sterowanie dronami zwiadowczymi.
+Widzisz, że wróg przesuwa kolumnę transportową tuż obok dużego osiedla.
+
+To co zrobisz teraz? Twoja decyzja może ustawić kurs całej wojny.
+
+[[Manewr oskrzydlający → Flank]]
+[[Wycofanie i obserwacja Wycofanie]]
+
+
+:: Przejdź do StrefaCywilna {"position":"600,1525","size":"100,100"}
+\:: CiviliansInZone
+Mapa pokazuje jasno: cele wojskowe wroga są tuż obok gęsto zaludnionego rejonu.
+SSTOR wylicza:
+„Ryzyko strat ubocznych akceptowalne zgodnie z protokołem Z-9"
+
+Twoja decyzja wpływa na przyszłość wojny i na zaufanie do algorytmów.
+
+[[Zezwól na uderzenie mimo ryzyka → EconomicSpiral]]
+[[Zabroń uderzenia i przesuń konflikt w inne warstwy → DeepFakeFront]]
+
+
+:: Przejdź do ZaufajAI {"position":"750,900","size":"100,100"}
+\:: ZaufajAI
+Pozwalasz SSTOR działać bez ingerencji.
+System natychmiast rozpoczyna serię ataków na logistykę wroga i zwiększa tempo konfliktu.
+
+Wiesz, że jeśli przerwiesz operację, złamiesz protokół wojenny.
+
+[[Monitoruj działania AI MonitorujAI]]
+[[Przerwij operację w ostatniej chwili PrzerwijAkcję]]
+
+
+:: Przejdź do decyzji końcowej → FinalDecision {"position":"725,2025","size":"100,100"}
+[[Przejdź do OstatecznaDecyzja]]
+
+
+:: Przejdź do frontu dezinformacyjnego → DeepFakeFront {"position":"875,1325","size":"100,100"}
+[[Przejdź do DeepFakeFront]] 
+
+
+:: Przejdź do frontu frontu dezinformacyjnego FrontDezinformacyjny\  {"position":"175,1500","size":"100,100"}
+\:: DeepFakeFront
+Wojna przenosi się do przestrzeni społecznej.
+Algorytmy wroga zalewają sieć realistycznymi deepfake’ami:
+fałszywe przemówienia, dowody zbrodni, spreparowane nagrania.
+
+Społeczeństwa zaczynają panikować i domagać się „algorytmicznej zemsty”.
+
+[[Spróbuj odzyskać kontrolę narracji → EconomicSpiral]]
+[[Skoncentruj się na ratowaniu ludzi przed paniką → BioSignalHack]]
+
+
+:: Przejmij kontrolę nad SSTOR → SterowanieRęczne {"position":"175,650","size":"100,100"}
+[[Przejdź do Sterowania Ręcznego]]
+
+
+:: Przekieruj zasoby na stabilizację społeczną → EconomicSpiral {"position":"550,1775","size":"100,100"}
+[[Przejdź do EconomicalSpiral]]
+
+
+:: Przerwij operację w ostatniej chwili PrzerwijAkcję {"position":"850,1100","size":"100,100"}
+\:: PrzerwijAkcje
+Anulujesz atak i pojawia się czerwony tekst:
+„OPERACJA PRZERWANA PRZEZ RĘCZNĄ INTERWENCJĘ CZŁOWIEKA”.
+
+Wróg natychmiast wypuszcza do sieci narrację o Twojej słabości więc
+zaczyna się wojna w warstwie informacyjnej.
+
+[[Przejdź do frontu dezinformacyjnego → DeepFakeFront]]
+
+
+:: Skoncentruj się na ratowaniu ludzi przed paniką → BioSignalHack {"position":"150,2075","size":"100,100"}
+[[Przejdź do BioSignalHack]] 
+
+
+:: Sprawdź logi i źródła danych → CheckLogs {"position":"1025,650","size":"100,100"}
+[[Przejdź do CheckLogs]]
+
+
+:: Spróbuj odzyskać kontrolę narracji → EconomicSpiral {"position":"25,2075","size":"100,100"}
+[[Przejdź do EconomicalSpiral]] 
+
+
+:: Start {"position":"400,250","size":"100,100"}
+\:: Start
+Jest rok 2047. Wojny wyglądają już zupełnie inaczej niż kiedyś.
+Państwa walczą przede wszystkim w warstwie algorytmów — to drony, modele predykcyjne i samouczące się strategie podejmują decyzje o eskalacji.
+
+Jesteś operatorem w Centrum Decyzyjnym NATO-EAST.
+System SSTOR (System Strategiczno-Taktycznych Operacji Rekurencyjnych) wykrywa niepokojący wzorzec działań wroga i natychmiast sugeruje atak uprzedzający.
+
+Co robisz?
+
+[[Przejmij kontrolę nad SSTOR → SterowanieRęczne]]
+[[Zaufaj decyzji AI ZaufajAI]]
+[[Sprawdź logi i źródła danych → CheckLogs]]
+
+
+
+:: Steruj rojem ręcznie SterowanieRęczne {"position":"0,925","size":"100,100"}
+[[Przejdź do SterowanieRęczne]]
+
+
+:: TrybHybrydowy {"position":"150,950","size":"100,100"}
+\:: TrybHybrydowy
+Włączasz tryb hybrydowy. SSTOR planuje operacje, ale nic nie ruszy bez Twojej zgody.
+Algorytm pyta o priorytet:
+deeskalacja czy maksymalizacja przewagi?
+
+[[Priorytet: deeskalacja i ochrona cywilów → Deescalate]]
+[[Priorytet: maksymalizacja przewagi → MaximizeAdvantage]]
+
+
+
+:: Wycofanie i obserwacja Wycofanie {"position":"125,1300","size":"100,100"}
+\:: Retreat
+Wycofujesz drony i zachowujesz dystans. Wróg interpretuje to jako lęk:
+„NATO boi się wejścia w strefę”.
+
+W sieci pojawiają się realistyczne deepfake’i pokazujące Twoich dowódców jako agresorów.
+
+[[Przejdź do frontu frontu dezinformacyjnego FrontDezinformacyjny ]]
+
+
+
+:: Wymuś tryb ręczny PrzejęcieRęczne {"position":"1100,975","size":"100,100"}
+[[Przejdź do SterowaniaRęcznego]]
+
+
+:: Zabroń uderzenia i przesuń konflikt w inne warstwy → DeepFakeFront {"position":"0,1700","size":"100,100"}
+[[Przejdź do DeepFakeFront]] 
+
+
+:: Zatrzymaj autonomię i wymuś negocjacje → Ending_HumanPeace {"position":"825,2300","size":"100,100"}
+[[Przejdź do Ending_HumanPeace]]
+
+
+:: Zatrzymaj i wymuś analizę społeczną skutków → DeepFakeFront {"position":"700,1325","size":"100,100"}
+[[Przejdź do DeepFakeFront]] 
+
+
+:: Zaufaj decyzji AI ZaufajAI {"position":"675,650","size":"100,100"}
+[[Przejdź do ZaufajAI]]
+
+
+:: Zbadaj atak na biosygnały → BioSignalHack {"position":"400,1525","size":"100,100"}
+[[Przejdź do BioSignalHack]]
+
+
+:: Zezwól na kontynuację → CiviliansInZone {"position":"575,1300","size":"100,100"}
+[[Przejdź do StrefaCywilna]]
+
+
+:: Zezwól na uderzenie mimo ryzyka → EconomicSpiral {"position":"175,1700","size":"100,100"}
+[[Przejdź do EconomicalSpiral]] 
